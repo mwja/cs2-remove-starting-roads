@@ -1,0 +1,26 @@
+<Publish>
+	<!--Set ModId to the number printed by the first publish. Needed for NewVersion and Update.-->
+	<ModId Value="" />
+	<DisplayName Value="Remove Starting Roads" />
+	<ShortDescription Value="Start new cities on bare land, without the roads and highways the map comes with." />
+	<LongDescription>Removes the roads and highways a map comes with when you start a new city, so you can lay out everything yourself.
+
+# How To Use
+Start a new city. The map's roads are removed automatically, and you can turn this off in Options → Remove Starting Roads.
+
+If you've already started a city and nobody lives there yet, use "Remove all roads now" in the same place.
+
+# Good To Know
+- Road connections to the outside go too. You'll need another way to add those back, such as an outside connections mod.
+- Train tracks are kept, and so are roads that belong to a building.
+- Loading a saved city never removes anything, and the mod does nothing in a city that has residents.</LongDescription>
+	<!--Path relative to the project folder (the directory ModPublisher runs in)-->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<Tag Value="Code Mod" />
+	<Disclosure>AI was used in the development of this mod. I am a senior software developer and this is a personal project.</Disclosure>
+	<!--Keep in step with Version in RemoveStartingRoads.csproj-->
+	<ModVersion Value="1.0.0" />
+	<GameVersion Value="1.7.*" />
+	<Dependency Id="" />
+	<ChangeLog>First release.</ChangeLog>
+</Publish>
