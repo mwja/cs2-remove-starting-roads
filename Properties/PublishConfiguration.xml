@@ -19,6 +19,7 @@ If you've already started a city and nobody lives there yet, use "Remove all roa
 	<Tag Value="Code Mod" />
 	<Disclosure>AI was used in the development of this mod. I am a senior software developer and this is a personal project.</Disclosure>
 	<!--Keep in step with Version in RemoveStartingRoads.csproj-->
+	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/remove-starting-roads.1959314/" />
 	<ModVersion Value="1.0.0" />
 	<GameVersion Value="1.7.*" />
 	<Dependency Id="" />
